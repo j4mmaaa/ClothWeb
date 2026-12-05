@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="ClothWeb - Clothing and Textiles learning resource for BTLED-HE students"
+    />
+    <title>ClothWeb | Clothing & Textiles Learning Hub</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="ClothWeb home"><img class="brand-logo" src="images/clothweb-logo.jpg" alt="clothweb-logo"><span class="brand-name">ClothWeb</span></a>
+      <nav id="navigation" class="top-navigation" aria-label="Main navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#fabrics">Fabrics</a>
+        <a class="nav-link" href="#tools">Sewing Tools</a>
+        <a class="nav-link" href="#care">Clothing Care</a>
+        <a class="nav-link" href="#garment">Garment Construction</a>
+        <a class="nav-link" href="#design">Cloth Design</a>
+        <a class="nav-link" href="#quiz">Quiz</a>
+        <a class="nav-link" href="#activity">Design Activity</a>
+        <a class="nav-link" href="#about">About Us</a>
+      </nav>
+      <div class="top-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">☾</button>
+        <button id="menuToggle" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+    <main id="main">
+      <section id="home" class="page active">
+        <div class="hero" id="homeSwarm">
+          <div class="swarm-cursor" aria-hidden="true">
+            <canvas id="swarmCursorCanvas" class="swarm-cursor-canvas"></canvas>
+          </div>
+          <div class="hero-copy">
+            <span class="eyebrow">YOUR CLOTHING & TEXTILES LEARNING HUB</span>
+            <h1>ClothWeb</h1>
+            <h1><em>Explore fabrics.<br>Create with purpose.</em></h1>
+            <p>
+              A friendly learning space for BTLED-HE students to discover
+              textiles, master sewing essentials, care for clothing, and build
+              garments with confidence.
+            </p>
+            <a class="button primary" href="#fabrics">Start learning ↗</a>
+            <div class="hero-note">
+              <b>✳ Learn by exploring</b
+              ><small>Simple guides. Useful knowledge. Creative skills.</small>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="fabric-shape one"></div>
+            <div class="fabric-shape two"></div>
+            <div class="fabric-shape three"></div>
+            <span>THE ART OF TEXTILES</span
+            ><b>Make something<br /><i>meaningful.</i></b>
+          </div>
+        </div>
+        <div class="grid-motion-wrap" aria-label="Textile image motion gallery">
+          <div class="grid-motion" id="gridMotion" aria-hidden="true"></div>
+          <div class="grid-motion-label">TEXTURES · TOOLS · CREATIVITY</div>
+        </div>
+        <div class="intro">
+          <b>01 / DISCOVER</b>
+          <p>
+            Build your foundation in clothing and textiles—one topic, one skill,
+            and one creation at a time.
+          </p>
+        </div>
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">EXPLORE THE LEARNING LIBRARY</span>
+            <h2>What would you like<br /><em>to learn today?</em></h2>
+          </div>
+          <p>
+            Choose a learning area and explore practical information designed to
+            support your studies and hands-on activities.
+          </p>
+        </div>
+        <div class="tile-grid">
+          <a class="tile" href="#fabrics"
+            ><b>01</b><span>▧</span>
+            <h3>Fabrics & Textiles</h3>
+            <p>
+              Discover fibers, fabric types, characteristics, and everyday uses.
+            </p></a
+          >
+          <a class="tile" href="#tools"
+            ><b>02</b><span>✂</span>
+            <h3>Sewing Tools & Equipment</h3>
+            <p>
+              Learn essential tools, equipment, and their proper functions.
+            </p></a
+          >
+          <a class="tile" href="#care"
+            ><b>03</b><span>♧</span>
+            <h3>Clothing Care</h3>
+            <p>
+              Learn washing, drying, ironing, storage, and garment maintenance.
+            </p></a
+          >
+          <a class="tile" href="#garment"
+            ><b>04</b><span>⌁</span>
+            <h3>Garment Construction</h3>
+            <p>
+              Follow the basic steps of planning, measuring, cutting, and
+              sewing.
+            </p></a
+          >
+          <a class="tile" href="#design"
+            ><b>05</b><span>✎</span>
+            <h3>Cloth Design</h3>
+            <p>
+              Explore color, patterns, motifs, and creative textile design.
+            </p></a
+          >
+        </div>
+      </section>
+
+      <section id="fabrics" class="page">
+        <div class="page-heading">
+          <span class="eyebrow">01 / FABRICS & TEXTILES</span>
+          <h1>Every fabric has<br /><em>a story to tell.</em></h1>
+          <p>
+            Understand where fabrics come from, how they feel, and why their
+            properties matter when choosing materials.
+          </p>
+        </div>
+        <div class="content-panel">
+          <div class="panel-heading">
+            <h2>Common fabric types</h2>
+            <small>SELECT A FABRIC TO LEARN MORE</small>
+          </div>
+          <div id="fabricGrid" class="cards-grid"></div>
+        </div>
+      </section>
+
+      <section id="tools" class="page">
+        <div class="page-heading">
+          <span class="eyebrow">02 / SEWING TOOLS & EQUIPMENT</span>
+          <h1>Know your tools.<br /><em>Work with confidence.</em></h1>
+          <p>
+            Select a tool to open its complete learning guide, picture, purpose,
+            and instructions for proper use.
+          </p>
+        </div>
+        <div id="toolsGrid" class="cards-grid"></div>
+      </section>
+
+      <section id="care" class="page">
+        <div class="page-heading">
+          <span class="eyebrow">03 / CLOTHING CARE & MAINTENANCE</span>
+          <h1>Care for clothes.<br /><em>Make them last.</em></h1>
+          <p>
+            Good clothing care helps preserve fabric quality, maintain
+            appearance, and extend the useful life of garments.
+          </p>
+        </div>
+        <div id="careGrid" class="cards-grid"></div>
+      </section>
+
+      <section id="garment" class="page">
+        <div class="page-heading">
+          <span class="eyebrow">04 / BASIC GARMENT CONSTRUCTION</span>
+          <h1>From an idea<br /><em>to a finished piece.</em></h1>
+          <p>
+            Explore the beginner-friendly stages of constructing a simple
+            garment.
+          </p>
+        </div>
+        <div id="garmentGrid" class="cards-grid"></div>
+      </section>
+
+      <section id="design" class="page">
+        <div class="page-heading">
+          <span class="eyebrow">05 / CLOTH DESIGN</span>
+          <h1>Design with color.<br /><em>Create with meaning.</em></h1>
+          <p>
+            Explore design elements and fabric decoration techniques used to
+            create unique textile surfaces.
+          </p>
+        </div>
+
+        <section class="design-photo-gallery" aria-label="Cloth design photo slider gallery">
+          <div class="design-gallery-heading">
+            <div>
+              <span class="eyebrow">CREATIVE INSPIRATION</span>
+              <h2>THE ZPPSU SCHOOL UNIFORM DESIGNS</h2>
+              <p>𝑀𝑅. & 𝑀𝑆. 𝑍𝑃𝑃𝑆𝑈 2026  𝑂𝐹𝐹𝐼𝐶𝐼𝐴𝐿 𝑆𝐶𝐻𝑂𝑂𝐿 𝑈𝑁𝐼𝐹𝑂𝑅𝑀 𝑃𝐻𝑂𝑇𝑂𝑆.</p>
+            </div>
+            <div class="design-gallery-controls">
+              <button class="circle-btn" id="designGalleryPrev" type="button" aria-label="Previous gallery photos">‹</button>
+              <button class="circle-btn" id="designGalleryNext" type="button" aria-label="Next gallery photos">›</button>
+            </div>
+          </div>
+          <div class="design-gallery-track" id="designGalleryTrack" aria-label="10 local cloth design photos">
+            <!-- Gallery slides are generated from local files in images/design-gallery/. -->
+          </div>
+          <div class="design-gallery-foot">
+            <span id="designGalleryCount" aria-live="polite">01 / 10</span>
+            <span>Use the arrows or swipe to browse</span>
+          </div>
+        </section>
+
+        <section class="uniform-downloads" aria-labelledby="uniformDownloadsTitle">
+          <div class="uniform-downloads-heading">
+            <span class="eyebrow">ZPPSU UNIFORM RESOURCES</span>
+            <h2 id="uniformDownloadsTitle">Download School Uniform Layouts</h2>
+            <p>Download the official school uniform layout PDF files on your devices</p>
+          </div>
+          <div class="uniform-download-grid">
+            <a class="uniform-download-btn" href="pdf/CMEuniform.pdf" download>
+              <i class="fas fa-file-pdf" aria-hidden="true"></i>
+              <span>COLLEGE OF MARITIME EDUCATION UNIFORM</span>
+              <i class="fas fa-download download-icon" aria-hidden="true"></i>
+            </a>
+            <a class="uniform-download-btn" href="pdf/UniformFemalewithpants.pdf" download>
+              <i class="fas fa-file-pdf" aria-hidden="true"></i>
+              <span>FEMALE UNIFORM WITH PANTS</span>
+              <i class="fas fa-download download-icon" aria-hidden="true"></i>
+            </a>
+            <a class="uniform-download-btn" href="pdf/UniformFemalewithskirt.pdf" download>
+              <i class="fas fa-file-pdf" aria-hidden="true"></i>
+              <span>FEMALE UNIFORM WITH SKIRTS</span>
+              <i class="fas fa-download download-icon" aria-hidden="true"></i>
+            </a>
+            <a class="uniform-download-btn" href="pdf/UniformPathFit.pdf" download>
+              <i class="fas fa-file-pdf" aria-hidden="true"></i>
+              <span>MALE & FEMALE PathFit UNIFORM</span>
+              <i class="fas fa-download download-icon" aria-hidden="true"></i>
+            </a>
+            <a class="uniform-download-btn" href="pdf/UniformSHSfemale.pdf" download>
+              <i class="fas fa-file-pdf" aria-hidden="true"></i>
+              <span>FEMALE UNIFORM SENIOR HIGH SCHOOL</span>
+              <i class="fas fa-download download-icon" aria-hidden="true"></i>
+            </a>
+            <a class="uniform-download-btn" href="pdf/UniformSHSmale.pdf" download>
+              <i class="fas fa-file-pdf" aria-hidden="true"></i>
+              <span>MALE UNIFORM SENIOR HIGH SCHOOL</span>
+              <i class="fas fa-download download-icon" aria-hidden="true"></i>
+            </a>
+            <a class="uniform-download-btn" href="pdf/UniformMaleplain.pdf" download>
+              <i class="fas fa-file-pdf" aria-hidden="true"></i>
+              <span>MALE UNIFORM WITH PLAIN DESIGN</span>
+              <i class="fas fa-download download-icon" aria-hidden="true"></i>
+            </a>
+            <a class="uniform-download-btn" href="pdf/UniformMalewithREDstripe.pdf" download>
+              <i class="fas fa-file-pdf" aria-hidden="true"></i>
+              <span>MALE UNIFORM WITH RED STRIPE</span>
+              <i class="fas fa-download download-icon" aria-hidden="true"></i>
+            </a>
+          </div>
+        </section>
+
+        <h2 class="subheading">Elements of cloth design</h2>
+        <div id="designGrid" class="cards-grid"></div>
+        <h2 class="subheading">Fabric decoration techniques</h2>
+        <div id="techniqueGrid" class="cards-grid"></div>
+      </section>
+
+      <section id="quiz" class="page">
+        <div class="page-heading">
+          <span class="eyebrow">CHECK YOUR UNDERSTANDING</span>
+          <h1>ClothWeb <em>Learning Quiz</em></h1>
+          <p>
+            30 questions • Random order • Instant feedback. Results are sent to the connected Google Sheet.
+          </p>
+        </div>
+        <div class="content-panel">
+          <div class="profile-grid">
+            <label
+              >Student name *<input
+                id="studentName" required
+                placeholder="Enter your complete name" /></label
+            ><label
+              >Year *<select id="studentYear" required>
+                <option value="">Select year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+              </select></label
+            ><label
+              >Course / Section *<input
+                id="studentCourse" required
+                placeholder="e.g. BTLED-HE 2A"
+            /></label>
+          </div>
+          <p id="profileError" class="form-error" role="alert" hidden>Please complete your student name, year, and course/section before starting the quiz.</p>
+          <p class="muted google-connection-note">Your quiz score and the student details you enter will be shared with the website administrator through Google Sheets for class records. Please enter only the requested information.</p>
+          <div id="quizIntro">
+            <p>
+              Test your knowledge of fabrics, sewing tools, clothing care,
+              garment construction, and cloth design.
+            </p>
+            <button id="startQuiz" class="button primary">
+              Start 30-item quiz
+            </button>
+          </div>
+          <div id="quizBox" hidden>
+            <div class="quiz-meta">
+              <b id="quizProgress">Question 1 of 30</b
+              ><span id="quizScore">Score: 0</span>
+            </div>
+            <div class="progress"><span id="progressFill"></span></div>
+            <h2 id="questionText"></h2>
+            <div id="answerOptions" class="answer-list"></div>
+            <p id="feedback" class="feedback" aria-live="polite"></p>
+            <button id="nextQuestion" class="button primary" disabled>
+              Next question →
+            </button>
+          </div>
+          <div id="quizResult" hidden>
+            <h2 id="resultTitle">Quiz complete!</h2>
+            <p id="resultText"></p>
+            <button id="retryQuiz" class="button primary">Try again</button
+            ><button id="exportQuiz" class="button secondary">
+              Export attempts CSV
+            </button>
+          </div>
+          <div class="history-head">
+            <h3>Saved quiz attempts</h3>
+            <button id="exportHistory" class="button secondary small">
+              Export CSV
+            </button>
+          </div>
+          <div id="quizHistory"></div>
+        </div>
+      </section>
+
+      <section id="activity" class="page">
+        <div class="page-heading">
+          <span class="eyebrow">CREATE • EXPERIMENT • SHARE</span>
+          <h1>Design <em>Activity</em></h1>
+          <p>
+            Apply your textile knowledge by creating an original fabric or
+            clothing design. Upload your photo to the connected Google Drive folder.
+          </p>
+        </div>
+        <div class="activity-layout">
+          <div class="content-panel">
+            <span class="eyebrow">STUDENT TASK</span>
+            <h2>Create a textile motif</h2>
+            <p>
+              Design a repeating motif or decorative fabric surface using a
+              technique discussed in ClothWeb. Your work may be hand-drawn,
+              painted, printed, embroidered, woven, or digitally designed.
+            </p>
+            <ol>
+              <li>
+                Choose a theme and identify your intended fabric or garment.
+              </li>
+              <li>Sketch your motif and plan the colors and arrangement.</li>
+              <li>Apply a suitable textile decoration technique.</li>
+              <li>Take a clear photo of your finished design.</li>
+              <li>Upload your work and write a short description.</li>
+            </ol>
+            <button id="openSubmission" class="button primary">
+              ＋ Submit your design</button
+            ><button id="exportDesigns" class="button secondary">
+              Export saved work as CSV
+            </button>
+          </div>
+          <div class="activity-art">
+            <span>DESIGN • MAKE • REFLECT</span
+            ><b>Every pattern<br />begins with<br /><i>an idea.</i></b>
+          </div>
+        </div>
+        <div class="content-panel saved-panel">
+          <div class="panel-heading">
+            <h2>Recent design previews on this device</h2>
+            <small>LOCAL PREVIEWS • ORIGINAL PHOTOS ARE SENT TO GOOGLE DRIVE</small>
+          </div>
+          <div id="savedDesigns" class="saved-designs"></div>
+        </div>
+      </section>
+
+      <section id="about" class="page">
+        <div class="page-heading">
+          <span class="eyebrow">ABOUT ClothWeb</span>
+          <h1>Learning through<br /><em>creativity and craft.</em></h1>
+          <p>
+            ClothWeb is a learning-resource website designed to support BTLED-HE
+            students in understanding clothing and textiles through organized
+            guides and practical activities.
+          </p>
+        </div>
+        <section class="school-feature" aria-label="Zamboanga Peninsula Polytechnic State University">
+          <img class="school-photo" src="images/zppsu-campus.jpg" alt="Zamboanga Peninsula Polytechnic State University campus building">
+          <div class="school-overlay">
+            <img src="images/zppsu-logo.png" alt="Zamboanga Peninsula Polytechnic State University seal">
+            <div><span class="eyebrow">OUR INSTITUTION</span><h2>Zamboanga Peninsula Polytechnic State University</h2><p>R.T. Lim Boulevard, Baliwasan, Zamboanga City, 7000, Philippines</p></div>
+          </div>
+        </section>
+
+        <section class="reference-panel" aria-labelledby="referencesTitle">
+          <div class="reference-heading">
+            <span class="eyebrow">LEARNING SOURCES</span>
+            <h2 id="referencesTitle">References</h2>
+            <p>These educational and institutional resources support the topics discussed throughout ClothWeb. Select a source to read the original material.</p>
+          </div>
+          <div class="reference-grid">
+            <article class="reference-group">
+              <h3>Fabrics and Textiles</h3>
+              <ul>
+                <li><a href="https://extension.oregonstate.edu/4h/family-consumer-science-projects" target="_blank" rel="noopener noreferrer">Oregon State University Extension Service. (n.d.). <em>4-H Clothing Construction Fact Sheet Series: Fibers and Fabrics (4-H 320-17).</em></a></li>
+                <li><a href="https://extension.uga.edu/" target="_blank" rel="noopener noreferrer">University of Georgia Cooperative Extension. (n.d.). <em>Fiber types.</em></a></li>
+                <li><a href="https://ecommons.cornell.edu/entities/publication/2f579231-74c9-4a38-b596-47a75c47652b" target="_blank" rel="noopener noreferrer">Cornell Cooperative Extension. (1999). <em>Fiber facts.</em></a></li>
+              </ul>
+            </article>
+            <article class="reference-group">
+              <h3>Sewing Tools and Equipment</h3>
+              <ul>
+                <li><a href="https://extension.usu.edu/sewing/research/basic-sewing-supplies" target="_blank" rel="noopener noreferrer">Proctor, D., Olsen, R. H., &amp; USU Extension. (n.d.). <em>Basic sewing supplies.</em> Utah State University Extension.</a></li>
+                <li><a href="https://extension.oregonstate.edu/4h/family-consumer-science-projects" target="_blank" rel="noopener noreferrer">Oregon State University Extension Service. (n.d.). <em>Sewing equipment (4-H 320-11).</em></a></li>
+              </ul>
+            </article>
+            <article class="reference-group">
+              <h3>Clothing Care and Maintenance</h3>
+              <ul>
+                <li><a href="https://www.ftc.gov/business-guidance/resources/clothes-captioning-complying-care-labeling-rule" target="_blank" rel="noopener noreferrer">Federal Trade Commission. (n.d.). <em>Clothes captioning: Complying with the Care Labeling Rule.</em></a></li>
+                <li><a href="https://ised-isde.canada.ca/site/office-consumer-affairs/en/product-safety-recalls-and-labelling/guide-apparel-and-textile-care-symbols" target="_blank" rel="noopener noreferrer">Competition Bureau Canada. (n.d.). <em>Guide to apparel and textile care symbols.</em></a></li>
+              </ul>
+            </article>
+            <article class="reference-group">
+              <h3>Basic Garment Construction</h3>
+              <ul>
+                <li><a href="https://extension.oregonstate.edu/4h/clothing-construction" target="_blank" rel="noopener noreferrer">Oregon State University Extension Service. (n.d.). <em>Clothing construction.</em></a></li>
+                <li><a href="https://extension.oregonstate.edu/4h/family-consumer-science-projects" target="_blank" rel="noopener noreferrer">Oregon State University Extension Service. (n.d.). <em>Pattern skills (4-H 320-18), cutting skills (4-H 320-12), and plain seams and seam finishes (4-H 320-19).</em></a></li>
+              </ul>
+            </article>
+            <article class="reference-group">
+              <h3>Cloth Design and Textile Decoration</h3>
+              <ul>
+                <li><a href="https://extension.usu.edu/research/elements-of-design" target="_blank" rel="noopener noreferrer">Roueche, J., &amp; Shirley, L. (2010). <em>Elements of design for clothing and textiles.</em> Utah State University Extension.</a></li>
+                <li><a href="https://museum.gwu.edu/textile-traditions" target="_blank" rel="noopener noreferrer">The George Washington University Museum and The Textile Museum. (n.d.). <em>Textile traditions.</em></a></li>
+                <li><a href="https://museum.gwu.edu/decoration" target="_blank" rel="noopener noreferrer">The George Washington University Museum and The Textile Museum. (n.d.). <em>Decoration.</em></a></li>
+              </ul>
+            </article>
+          </div>
+          <p class="reference-note">Note: Links open the original publisher or institution website. Publication dates are shown as “n.d.” where no date is clearly provided on the source page.</p>
+        </section>
+
+        <div class="content-panel">
+          <h2>Our learning goals</h2>
+          <ul class="goal-list">
+            <li>
+              Provide user-friendly learning resources about Clothing and
+              Textiles Education.
+            </li>
+            <li>
+              Organize materials about fabric types, characteristics, and uses.
+            </li>
+            <li>
+              Present sewing tools and equipment with pictures and explanations
+              of their functions.
+            </li>
+            <li>
+              Support learning about clothing care, maintenance, and basic
+              garment construction.
+            </li>
+            <li>
+              Encourage students to explore cloth design and creative textile
+              techniques.
+            </li>
+          </ul>
+        </div>
+        <div class="team-head">
+          <div>
+            <span class="eyebrow">THE PEOPLE BEHIND THE PROJECT</span>
+            <h2>Our team</h2>
+          </div>
+          <div>
+            <button id="teamPrev" class="circle-btn">←</button>
+            <button id="teamNext" class="circle-btn">→</button>
+          </div>
+        </div>
+        <p class="muted team-description">
+          <h4> We are a team of nine researchers from Zamboanga Peninsula Polytechnic State University, guided by our research adviser. Together we developed and evaluated this web- and mobile-based module to make learning Garments and Textiles more flexible, self-paced, and effective for students. </h4>
+        </p>
+        <div id="teamGallery" class="team-gallery"></div>
+        <section class="adviser-section" aria-labelledby="adviserTitle">
+          <div class="adviser-photo">
+            <img src="images/team/research-adviser.jpg" alt="Research adviser portrait" onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder');this.parentElement.innerHTML='<span>ADD ADVISER PHOTO</span><small>images/team/research-adviser.jpg</small>'">
+          </div>
+          <div class="adviser-info">
+            <span class="eyebrow">RESEARCH GUIDANCE</span>
+            <h2 id="adviserTitle">Mr. Eliazer A. Awali, LPT</h2>
+            <h3 class="adviser-name">Our research adviser</h3>
+            <p>Our research adviser provided guidance, feedback, and support throughout the planning, development, and evaluation of the ClothWeb learning-resource website.</p>
+            <p class="adviser-edit-note">Professor in BTLED-ICT subjects such as Website Creation.</code>.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <div id="detailView" class="detail-view" hidden></div>
+    <div id="submissionModal" class="modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-dialog">
+        <button class="modal-close" data-close-modal aria-label="Close">
+          ×</button
+        ><span class="eyebrow">DESIGN SUBMISSION</span>
+        <h2>Share your textile work</h2>
+        <p class="muted">
+          Your photo is uploaded to the connected Google Drive folder. Your design details are recorded in Google Sheets.
+        </p>
+        <form id="submissionForm">
+          <div class="form-grid">
+            <label
+              >Student name *<input name="name" id="submissionName"
+            /></label>
+            <label
+              >Year<select name="year">
+                <option value="">Select year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+              </select></label
+            >
+            <label
+              >Course / Section *<input
+                name="course"
+                placeholder="e.g. BTLED-HE 2A"
+            /></label>
+            <label
+              >Design title *<input
+                name="title"
+                required
+                placeholder="Name your design"
+            /></label>
+            <label
+              >Technique *<select name="technique" required>
+                <option value="">Choose technique</option>
+                <option>Printing</option>
+                <option>Tie-dye</option>
+                <option>Embroidery</option>
+                <option>Appliqué</option>
+                <option>Fabric painting</option>
+                <option>Weaving</option>
+                <option>Other / Mixed</option>
+              </select></label
+            >
+            <label class="wide"
+              >Description<textarea
+                name="description"
+                rows="3"
+                placeholder="Describe your inspiration, materials, and process"
+              ></textarea>
+            </label>
+          </div>
+          <label class="upload-label"
+            >Upload design photo *<input
+              id="designImage"
+              type="file"
+              accept="image/png,image/jpeg,image/webp"
+              required
+            /><small
+              >JPG, PNG, or WEBP. Maximum 12 MB. Images are compressed before upload to Google Drive.</small
+            ></label
+          >
+          <img
+            id="imagePreview"
+            class="image-preview"
+            alt="Design preview"
+            hidden
+          />
+          <p id="submissionStatus" class="status" aria-live="polite"></p>
+          <button class="button primary" type="submit">Save my design</button>
+        </form>
+        <p class="muted google-connection-note">Google Drive and Google Sheets are connected by the website administrator. Do not submit private or sensitive information.</p>
+      </div>
+    </div>
+    <footer>
+      © <span id="yearNow"></span> ClothWeb • Clothing & Textiles Learning
+      Resource • ICT 7 Website Creation • BTLED-ICT • Zamboanga Polytechnic State University • College of Teacher Education
+    </footer>
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/swarm-cursor.js"></script>
+  </body>
+</html>
