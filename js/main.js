@@ -588,12 +588,12 @@ function openGuide(kind, title) {
   document.body.classList.add("guide-open");
   $("#detailView").scrollTop = 0;
   $("#detailView").innerHTML =
-    `<div class="detail-shell"><button class="back-btn" id="detailBack">← Back to ${kind === "tools" ? "Sewing Tools" : kind === "care" ? "Clothing Care" : kind === "garment" ? "Garment Construction" : kind === "design" || kind === "techniques" ? "Cloth Design" : "Fabrics"}</button><div class="detail-hero"><div><span class="eyebrow">${category.toUpperCase()} • LEARNING GUIDE</span><h1>${name}</h1><p>${desc}</p><div class="detail-box"><h3>Purpose and key points</h3><ul>${steps
+    `<div class="detail-shell"><button class="back-btn" id="detailBack">${kind === "tools" ? "Sewing Tools" : kind === "care" ? "Clothing Care" : kind === "garment" ? "Garment Construction" : kind === "design" || kind === "techniques" ? "Cloth Design" : "Fabrics"}</button><div class="detail-hero"><div><span class="eyebrow">${category.toUpperCase()} • LEARNING GUIDE</span><h1>${name}</h1><p>${desc}</p><div class="detail-box"><h3>Purpose and key points</h3><ul>${steps
       .slice(0, 3)
       .map((s) => `<li>${s}</li>`)
       .join(
         "",
-      )}</ul></div></div><img src="${image(img)}" alt="${name}"></div><div class="detail-columns"><div class="detail-box"><span class="eyebrow">PRACTICAL LEARNING</span><h2>Step-by-step guide</h2><ol class="detail-steps">${steps.map((s) => `<li>${s}</li>`).join("")}</ol></div><div class="detail-box"><span class="eyebrow">REMEMBER</span><h2>Good practice</h2><p>${kind === "care" ? "Always read and follow the garment care label. Choose gentle methods when you are unsure." : "Prepare your materials, work carefully, follow safety guidance, and review your work before finishing."}</p><p>Use the guide as a starting point and follow equipment or product instructions when applicable.</p></div></div>${reading}${["tools", "care"].includes(kind) ? video : ""}<button class="back-btn" id="detailBackBottom">← Back to topic list</button></div>`;
+      )}</ul></div></div><img src="${image(img)}" alt="${name}"></div><div class="detail-columns"><div class="detail-box"><span class="eyebrow">PRACTICAL LEARNING</span><h2></h2><ol class="detail-steps">${steps.map((s) => `<li>${s}</li>`).join("")}</ol></div><div class="detail-box"><span class="eyebrow">REMEMBER</span><h2>Good practice</h2><p>${kind === "care" ? "Always read and follow the garment care label. Choose gentle methods when you are unsure." : "Prepare your materials, work carefully, follow safety guidance, and review your work before finishing."}</p><p>Use the guide as a starting point and follow equipment or product instructions when applicable.</p></div></div>${reading}${["tools", "care"].includes(kind) ? video : ""}<button class="back-btn" id="detailBackBottom"> Back </button></div>`;
   $("#detailBack").onclick = closeGuide;
   $("#detailBackBottom").onclick = closeGuide;
   window.scrollTo(0, 0);
